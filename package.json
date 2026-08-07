@@ -12,7 +12,7 @@
   "license": "ISC",
   "dependencies": {
     "discord.js": "^14.25.1",
-    "dockerode": "^4.0.9"
+    "dockerode": "^5.0.0"
   },
   "devDependencies": {
     "@types/dockerode": "^4.0.1",
